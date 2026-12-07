@@ -39,3 +39,7 @@ reports/
 *.bak.*
 *.mcpb
 mcpb/src/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
